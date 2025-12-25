@@ -1,0 +1,10 @@
+{
+  "studentName": "Alex Johnson",
+  "overallScore": 7.5,
+  "skills": {
+    "pronunciation": 8.0,
+    "fluency": 6.5,
+    "vocabulary": 7.0,
+    "grammar": 7.5
+  }
+}
